@@ -16,14 +16,15 @@
 
   function apply(theme) {
     root.dataset.theme = theme;
-    const next = theme === 'dark' ? 'Light' : 'Dark';
+    const next = theme === 'dark' ? 'light' : 'dark';
+    const nextLabel = theme === 'dark' ? 'Light mode' : 'Dark mode';
     buttons().forEach(button => {
       button.dataset.mode = theme;
-      button.setAttribute('aria-label', `Switch to ${next.toLowerCase()} theme`);
+      button.setAttribute('aria-label', `Switch to ${next} theme`);
       button.setAttribute('aria-pressed', String(theme === 'dark'));
-      button.title = `Switch to ${next.toLowerCase()} theme`;
+      button.title = `Switch to ${next} theme`;
       const label = button.querySelector('[data-theme-label]');
-      if (label) label.textContent = next;
+      if (label) label.textContent = nextLabel;
     });
     if (!document.body.classList.contains('demo')) {
       const meta = document.querySelector('meta[name="theme-color"]');
