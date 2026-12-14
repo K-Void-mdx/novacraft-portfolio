@@ -147,3 +147,51 @@
     justify-content: flex-start;
   }
 }
+
+.trust-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 30px;
+  padding: 22px 0 6px;
+  font-size: .63rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.trust-strip span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.trust-strip span::before {
+  content: "✳";
+  color: var(--plum);
+  font-size: .72rem;
+  line-height: 1;
+  text-transform: none;
+}
+
+.plan-usd {
+  margin: 6px 0 0;
+  font-size: .72rem;
+  letter-spacing: .04em;
+  color: var(--muted);
+}
+
+.contact-intl {
+  margin-top: 20px;
+  font-size: .74rem;
+  letter-spacing: .03em;
+  color: rgba(255, 255, 255, .72);
+}
+
+@media (max-width: 620px) {
+  .trust-strip {
+    justify-content: flex-start;
+    gap: 8px 20px;
+    padding-top: 18px;
+  }
+}
