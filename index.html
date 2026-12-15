@@ -3,45 +3,41 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <script src="theme-init.js"></script>
-  <meta name="theme-color" content="#f7f5ef">
-  <meta name="description" content="NovaCraft is an independent studio building distinctive, thoughtful websites — plus application security and AI security research. Build. Secure. Deploy.">
-  <meta property="og:title" content="NOVA CRAFT'S STUDIO'S — Web design & security research">
-  <meta property="og:description" content="Distinctive websites and security research for businesses ready for their next chapter.">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="description" content="JDU Tech Labs — AI jailbreak research, Telegram & WhatsApp bots, web builds, and cybersecurity & reverse engineering.">
+  <meta property="og:title" content="JDU Tech Labs — AI, Bots, Web & Cybersecurity">
+  <meta property="og:description" content="AI jailbreaks, Telegram & WhatsApp bots, web builds, and cybersecurity & reverse engineering. Built sharp. Tested hard.">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="NovaCraft">
-  <meta property="og:url" content="https://novacraft-portfolio.vercel.app/">
-  <meta property="og:image" content="https://novacraft-portfolio.vercel.app/favicon.png">
+  <meta property="og:site_name" content="JDU Tech Labs">
+  <meta property="og:url" content="https://jdutechlabs.vercel.app/">
+  <meta property="og:image" content="https://jdutechlabs.vercel.app/favicon.svg">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="NOVA CRAFT'S STUDIO'S — Web design & security research">
-  <meta name="twitter:description" content="Distinctive websites and security research for businesses ready for their next chapter.">
-  <link rel="canonical" href="https://novacraft-portfolio.vercel.app/">
-  <title>NOVA CRAFT'S STUDIO'S — A little different. By design.</title>
-  <link rel="icon" href="favicon.png">
+  <meta name="twitter:title" content="JDU Tech Labs — AI, Bots, Web & Cybersecurity">
+  <meta name="twitter:description" content="AI jailbreaks, Telegram & WhatsApp bots, web builds, and cybersecurity & reverse engineering.">
+  <link rel="canonical" href="https://jdutechlabs.vercel.app/">
+  <title>JDU Tech Labs — AI, Bots, Web & Cybersecurity</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Manrope:wght@400;500;600;650;700;750;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="theme.css">
-  <link rel="stylesheet" href="security.css">
   <script src="site.js" defer></script>
-  <script src="theme-toggle.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
-    "name": "NOVA CRAFT'S STUDIO'S",
-    "alternateName": "NovaCraft",
-    "url": "https://novacraft-portfolio.vercel.app/",
-    "description": "Independent web design and development studio offering application security and AI security research. Build. Secure. Deploy.",
+    "name": "JDU Tech Labs",
+    "alternateName": "JDU",
+    "url": "https://jdutechlabs.vercel.app/",
+    "description": "Independent tech studio offering AI jailbreak research, Telegram and WhatsApp bots, web builds, and cybersecurity and reverse engineering.",
     "areaServed": ["Nigeria", "Worldwide"],
     "sameAs": [
-      "https://t.me/NovaCraftHQ",
-      "https://youtube.com/@novacrafttech",
-      "https://instagram.com/novacraft.studio3",
+      "https://t.me/JDUtechlabsCEO",
+      "https://t.me/JDUtechlabs_bot",
+      "https://t.me/JDUtechlabs_HQ",
       "https://github.com/K-Void-mdx"
     ],
-    "knowsAbout": ["Web development", "Application security", "AI security research", "Reverse engineering"],
+    "knowsAbout": ["AI jailbreak research", "Reverse engineering", "Red teaming", "Telegram bots", "WhatsApp bots", "Web development", "Cybersecurity"],
     "makesOffer": [
       { "@type": "Offer", "name": "Basic website", "price": "45000", "priceCurrency": "NGN" },
       { "@type": "Offer", "name": "Standard website", "price": "75000", "priceCurrency": "NGN" },
@@ -53,47 +49,251 @@
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <a class="wordmark" href="index.html" aria-label="NOVA CRAFT'S STUDIO'S home"><span>NOVA CRAFT'S</span><small>STUDIO'S <span class="brand-star" aria-hidden="true">✳</span></small></a>
-    <nav aria-label="Main navigation" id="main-nav"><a class="bakery-nav-link" href="demo-bakery.html">Bakery demo <span aria-hidden="true">✳</span></a><a href="#work">Selected work</a><a href="#studio">The studio</a><a href="#security">Security</a><a href="#pricing">Pricing</a><a class="nav-cta" href="#contact">Let's talk <span aria-hidden="true">↗</span></a></nav>
-    <div class="header-actions"><button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false"><svg class="theme-icon theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.4M12 19.1v2.4M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M2.5 12h2.4M19.1 12h2.4M4.9 19.1l1.7-1.7M17.4 6.6l1.7-1.7"></path></svg><svg class="theme-icon theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z"></path></svg><span class="theme-toggle-text" data-theme-label>Dark mode</span></button><button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button></div>
+    <a class="brand" href="index.html" aria-label="JDU Tech Labs home">
+      <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <rect x="12" y="17" width="40" height="32" rx="10" fill="#12161d" stroke="currentColor" stroke-width="3"/>
+        <path d="M32 9v8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="32" cy="7.5" r="2.5" fill="#6d4aff"/>
+        <rect x="6" y="27" width="5" height="12" rx="2.5" fill="#6d4aff"/>
+        <rect x="53" y="27" width="5" height="12" rx="2.5" fill="#6d4aff"/>
+        <circle cx="24" cy="31" r="4" fill="#6d4aff"/>
+        <circle cx="40" cy="31" r="4" fill="#6d4aff"/>
+        <path d="M24 41h16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-text"><strong>JDU</strong><small>Tech Labs</small></span>
+    </a>
+    <nav aria-label="Main navigation" id="main-nav">
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="https://t.me/JDUtechlabsCEO" target="_blank" rel="noopener noreferrer">Start a project <span aria-hidden="true">↗</span></a>
+    </nav>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
   </header>
+
   <main id="main">
-    <a class="bakery-alert" href="demo-bakery.html"><span>New interactive concept</span><strong>Butter & Crumb bakery demo is live</strong><span>Explore it ↗</span></a>
-    <section class="portfolio-hero section-shell">
-      <div class="hero-eyebrow"><span class="availability-dot"></span> Independent studio. Big possibilities.</div>
-      <div class="hero-heading-row"><h1>A little different.<br><span>By design.</span></h1><div class="hero-stamp" aria-hidden="true">GOOD DESIGN<br><b>✳</b><br>GREAT POSSIBILITIES</div></div>
-      <div class="hero-bottom"><p>Thoughtful websites for businesses ready for their next chapter — designed to feel like you, and built to keep you secure.</p><a class="button button-dark" href="#work">Explore the work <span aria-hidden="true">↘</span></a></div>
-      <div class="hero-showcase" aria-label="A preview of our bakery website concept">
-        <div class="showcase-image"></div><div class="showcase-shade"></div>
-        <div class="showcase-top"><span>BUTTER & CRUMB</span><span>Fresh from the studio · 2026</span></div>
-        <div class="showcase-content"><span class="eyebrow">A bakery concept with a little soul</span><h2>Good mornings.<br>Better croissants.</h2><a href="demo-bakery.html" class="button button-white">Meet Butter & Crumb <span aria-hidden="true">↗</span></a></div>
-        <span class="showcase-caption">BRAND EXPERIENCE / WEB DESIGN / DEVELOPMENT</span>
+    <section class="hero section-shell">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> Independent tech studio · Nigeria → Worldwide</p>
+        <h1>Build sharp.<br><span>Break weak.</span></h1>
+        <p class="hero-lede">JDU Tech Labs builds web products, bots, and AI tooling — then stress-tests the security before anyone else gets the chance.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://t.me/JDUtechlabsCEO" target="_blank" rel="noopener noreferrer">Start a project <span aria-hidden="true">↗</span></a>
+          <a class="button button-ghost" href="#work">See the work <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="hero-meta">
+          <span>Web builds</span><span>AI research</span><span>Bots</span><span>Security</span>
+        </div>
       </div>
-      <div class="hero-footnote"><span>Built with intention. Down to the last pixel.</span><span>Based in Nigeria · Working everywhere <span aria-hidden="true">↗</span></span></div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hero-glow"></div>
+        <div class="terminal">
+          <div class="terminal-bar"><span></span><span></span><span></span><em>jdu@techlabs — status</em></div>
+          <div class="terminal-body">
+            <svg class="terminal-robot" viewBox="0 0 64 64">
+              <rect x="12" y="17" width="40" height="32" rx="10" fill="#12161d" stroke="#dfe5ee" stroke-width="3"/>
+              <path d="M32 9v8" fill="none" stroke="#dfe5ee" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="32" cy="7.5" r="2.5" fill="#6d4aff"/>
+              <rect x="6" y="27" width="5" height="12" rx="2.5" fill="#6d4aff"/>
+              <rect x="53" y="27" width="5" height="12" rx="2.5" fill="#6d4aff"/>
+              <circle cx="24" cy="31" r="4" fill="#6d4aff"/>
+              <circle cx="40" cy="31" r="4" fill="#6d4aff"/>
+              <path d="M24 41h16" fill="none" stroke="#dfe5ee" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+            <p class="line"><span class="prompt">$</span> jdu init</p>
+            <p class="line ok">✓ web builds online</p>
+            <p class="line ok">✓ bots connected</p>
+            <p class="line ok">✓ security suite armed</p>
+            <p class="line"><span class="prompt">$</span> jdu research --ai<span class="cursor"></span></p>
+          </div>
+        </div>
+      </div>
     </section>
-    <div class="ticker" aria-hidden="true"><div>GOOD DESIGN IS GOOD BUSINESS <span>✳</span> SMALL DETAILS. BIG DIFFERENCE. <span>✳</span> GOOD DESIGN IS GOOD BUSINESS <span>✳</span> SMALL DETAILS. BIG DIFFERENCE. <span>✳</span></div></div>
-    <div class="trust-strip section-shell" aria-label="What you can expect"><span>Based in Nigeria</span><span>Working worldwide</span><span>Clear scope before payment</span><span>Revisions included</span></div>
-    <section id="work" class="section-shell section-space">
-      <div class="section-top"><p class="eyebrow">01 / SELECTED WORK</p><span class="muted">A few possibilities, brought to life.</span></div>
-      <div class="section-heading"><h2>Different businesses.<br>Same attention to detail.</h2><p>Explore seven concept websites. Real interactions, distinct personalities, and a glimpse of what we could make together.</p></div>
-      <div class="work-filters" role="group" aria-label="Filter projects"><button class="filter-chip active" data-filter="all" aria-pressed="true">All work <span>07</span></button><button class="filter-chip" data-filter="hospitality" aria-pressed="false">Food & hospitality</button><button class="filter-chip" data-filter="retail" aria-pressed="false">Retail & fashion</button><button class="filter-chip" data-filter="services" aria-pressed="false">Spaces & services</button></div>
-      <div class="project-grid">
-        <a class="project-card project-wide" href="demo-bakery.html" data-category="hospitality"><div class="project-visual bakery-visual"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1400&q=85" alt="Golden freshly baked pastries" loading="lazy"><span class="project-tag">NEW CONCEPT</span><div class="project-art"><span>BUTTER & CRUMB</span><strong>Made slowly.<br>Loved instantly.</strong></div><span class="project-open" aria-hidden="true">↗</span></div><div class="project-meta"><div><h3>Butter & Crumb</h3><p>Artisan bakery · Warm, buttery, irresistible</p></div><span>2026</span></div></a>
-        <a class="project-card" href="demo-restaurant.html" data-category="hospitality"><div class="project-visual"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=900&q=85" alt="Flame-grilled food served at a restaurant" loading="lazy"><div class="project-art"><span>THE FLAME GRILL</span><strong>Fire. Flavour.<br>Good company.</strong></div><span class="project-open" aria-hidden="true">↗</span></div><div class="project-meta"><div><h3>The Flame Grill</h3><p>Dining · A taste of something bold</p></div><span>↗</span></div></a>
-        <a class="project-card" href="demo-fashion.html" data-category="retail"><div class="project-visual"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85" alt="Fashion boutique shopping experience" loading="lazy"><div class="project-art"><span>MAISON</span><strong>Quiet luxury.<br>Loud impression.</strong></div><span class="project-open" aria-hidden="true">↗</span></div><div class="project-meta"><div><h3>Maison</h3><p>Fashion boutique · Effortless, by nature</p></div><span>↗</span></div></a>
-        <a class="project-card" href="demo-realestate.html" data-category="services"><div class="project-visual"><img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=900&q=85" alt="Contemporary home with landscaped outdoor space" loading="lazy"><div class="project-art"><span>PRESTIGE PROPERTIES</span><strong>A place for<br>what's next.</strong></div><span class="project-open" aria-hidden="true">↗</span></div><div class="project-meta"><div><h3>Prestige Properties</h3><p>Real estate · An elevated point of view</p></div><span>↗</span></div></a>
-        <a class="project-card" href="demo-barber.html" data-category="services"><div class="project-visual"><img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=900&q=85" alt="Warmly lit professional barbershop" loading="lazy"><div class="project-art"><span>BLADE & STYLE</span><strong>Look sharp.<br>Feel sharper.</strong></div><span class="project-open" aria-hidden="true">↗</span></div><div class="project-meta"><div><h3>Blade & Style</h3><p>Grooming · A cut above the ordinary</p></div><span>↗</span></div></a>
-        <a class="project-card" href="demo-ecommerce.html" data-category="retail"><div class="project-visual"><img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=900&q=85" alt="Contemporary streetwear fashion" loading="lazy"><div class="project-art"><span>VELVET ORIGINALS</span><strong>Wear your<br>own energy.</strong></div><span class="project-open" aria-hidden="true">↗</span></div><div class="project-meta"><div><h3>Velvet</h3><p>Streetwear · Everyday, reimagined</p></div><span>↗</span></div></a>
-        <a class="project-card" href="demo-fitness.html" data-category="services"><div class="project-visual"><img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=85" alt="Fully equipped strength training studio" loading="lazy"><div class="project-art"><span>IRONHOUSE</span><strong>Show up.<br>Level up.</strong></div><span class="project-open" aria-hidden="true">↗</span></div><div class="project-meta"><div><h3>IronHouse</h3><p>Fitness studio · Built for your next level</p></div><span>↗</span></div></a>
-      </div><p class="work-disclaimer">Independent concept projects, created to show what's possible.</p>
+
+    <div class="ticker" aria-hidden="true">
+      <div>AI RESEARCH <span>✦</span> BOT AUTOMATION <span>✦</span> WEB ENGINEERING <span>✦</span> SECURITY & REVERSE ENGINEERING <span>✦</span> AI RESEARCH <span>✦</span> BOT AUTOMATION <span>✦</span> WEB ENGINEERING <span>✦</span> SECURITY & REVERSE ENGINEERING <span>✦</span></div>
+    </div>
+
+    <section id="services" class="section-shell section-space">
+      <div class="section-top"><p class="eyebrow">01 / SERVICES</p><span class="muted">What we do</span></div>
+      <div class="section-heading">
+        <h2>Four ways to<br>make it happen.</h2>
+        <p>From the front end to the exploit path — one small studio, built for work that needs precision.</p>
+      </div>
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-head"><span class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2v4M12 18v4M2 12h4M18 12h4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M19.1 4.9l-2.8 2.8M7.7 16.3l-2.8 2.8"/><circle cx="12" cy="12" r="3.2"/></svg>
+          </span><span class="service-index">01</span></div>
+          <h3>AI Jailbreaks</h3>
+          <p>Reverse engineering, red teaming, and 0day research on AI systems. We map model behavior, prompt injection surfaces, and jailbreak paths — and document what matters.</p>
+          <span class="service-tag">RE · Red Team · 0day Research</span>
+        </article>
+        <article class="service-card">
+          <div class="service-head"><span class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 4v4M8 13h.01M16 13h.01M9 16h6M2 12v3M22 12v3"/></svg>
+          </span><span class="service-index">02</span></div>
+          <h3>Telegram &amp; WhatsApp Bots</h3>
+          <p>Custom bots for automation, alerts, payments, support, and community workflows. Built to be fast, reliable, and easy to run.</p>
+          <span class="service-tag">Telegram · WhatsApp · Automation</span>
+        </article>
+        <article class="service-card">
+          <div class="service-head"><span class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="15" rx="2.5"/><path d="M3 9h18M8 14h3M14 14h2"/></svg>
+          </span><span class="service-index">03</span></div>
+          <h3>Web Builds</h3>
+          <p>Landing pages, portfolios, and business sites. Clean design, responsive performance, and a clear path from first look to getting in touch.</p>
+          <span class="service-tag">Landing Pages · Portfolios · Business Sites</span>
+        </article>
+        <article class="service-card">
+          <div class="service-head"><span class="service-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.2 7.9-8 9-4.8-1.1-8-4.5-8-9V6l8-3Z"/><path d="M9 12l2 2 4-4"/></svg>
+          </span><span class="service-index">04</span></div>
+          <h3>Cybersecurity &amp; Reverse Engineering</h3>
+          <p>Application security, binary analysis, unpacking, and vulnerability research. Authorized assessments with clear findings and fixes.</p>
+          <span class="service-tag">AppSec · Binary Analysis · Vuln Research</span>
+        </article>
+      </div>
+      <p class="note">Security and research work is performed only with explicit written authorization.</p>
     </section>
-    <section id="studio" class="studio-section"><div class="section-shell section-space"><div class="section-top"><p class="eyebrow">02 / THE STUDIO</p><span>Small studio. Personal approach.</span></div><div class="studio-grid"><h2>Your business has<br>a story.<br><span>Let's give it<br>a home.</span></h2><div class="studio-copy"><span class="large-star" aria-hidden="true">✳</span><p>NOVA CRAFT'S STUDIO'S is an independent design and development studio with a simple belief: a great website should feel as good as it works.</p><p class="muted">We bring the design eye and the technical care. You bring the ambition. Together, we make something that feels unmistakably yours — and makes it easier for the right people to find you.</p><a class="text-link" href="#contact">A good conversation starts here ↗</a></div></div><div class="services-row"><article><span>01</span><h3>Design with character</h3><p>Distinctive layouts, thoughtful typography, and a visual language that belongs to your brand.</p></article><article><span>02</span><h3>Built to work beautifully</h3><p>Responsive development, purposeful interactions, and clear paths from browsing to getting in touch.</p></article><article><span>03</span><h3>Ready for your next chapter</h3><p>From a focused landing page to a growing online store. A considered foundation for what's ahead.</p></article></div></div></section>
-    <section id="security" class="section-shell section-space security-section"><div class="section-top"><p class="eyebrow">03 / SECURITY &amp; RESEARCH</p><span class="muted">Authorized work. Real findings.</span></div><div class="section-heading"><h2>Built to be trusted.<br><span>Tested to be sure.</span></h2><p>Alongside design, NovaCraft does application security and AI security research — finding the weaknesses before they become problems, and documenting what actually matters.</p></div><div class="security-grid"><article class="security-card"><span class="security-index">01</span><h3>Application Security</h3><p>Reviews and assessments of web apps and APIs — the weaknesses that open the door, and how to close them.</p></article><article class="security-card"><span class="security-index">02</span><h3>AI Security Research</h3><p>Prompt injection, model behavior and safety research — understanding how AI systems actually fail.</p></article><article class="security-card"><span class="security-index">03</span><h3>Reverse Engineering</h3><p>Binary analysis, unpacking and behavior tracing — understanding software from the inside out.</p></article><article class="security-card"><span class="security-index">04</span><h3>Authorized Red Teaming</h3><p>Scoped assessments under written authorization that map real attack paths and the fixes.</p></article><article class="security-card"><span class="security-index">05</span><h3>Vulnerability Research</h3><p>Careful, responsible research — documented clearly and disclosed the right way.</p></article><article class="security-card security-cta"><span class="security-index">↗</span><h3>Have a target in scope?</h3><p>Security work always starts with written authorization. Open a conversation and tell me the scope.</p><a class="text-link" href="https://t.me/nova_C_assistantbot" target="_blank" rel="noopener noreferrer">Talk security ↗</a></article></div><p class="security-note">Security research and testing are performed only with explicit written authorization.</p></section>
-    <section class="section-shell section-space" id="process"><div class="section-top"><p class="eyebrow">04 / HOW IT HAPPENS</p><span class="muted">Clear steps. No guesswork.</span></div><div class="section-heading"><h2>From “what if”<br>to “it's live.”</h2><p>A collaborative process that keeps you involved, informed, and excited about what's coming.</p></div><div class="process-grid"><article><span>01 / DISCOVER</span><h3>Start with you.</h3><p>We talk about your business, your audience, and what your website needs to achieve.</p></article><article><span>02 / CREATE</span><h3>Find the feeling.</h3><p>We shape the visual direction, refine the details, and build a responsive experience.</p></article><article><span>03 / LAUNCH</span><h3>Make your entrance.</h3><p>We review together, check the essentials, and get your new website out into the world.</p></article></div></section>
-    <section id="pricing" class="pricing-section section-shell section-space"><div class="section-top"><p class="eyebrow">05 / THE INVESTMENT</p><span class="muted">Upfront pricing. Thoughtful work.</span></div><div class="section-heading"><h2>Small beginnings.<br>Big potential.</h2><p>Choose a starting point. We'll discuss the details and agree on the scope before the work begins.</p></div><div class="pricing-grid"><article class="pricing-card"><span class="eyebrow">THE ESSENTIALS</span><h3>Basic</h3><p>A focused first impression.</p><div class="plan-price">₦45,000<span> / project</span></div><p class="plan-usd">International: $50</p><ul><li>One thoughtfully designed page</li><li>Responsive across screen sizes</li><li>Contact form & WhatsApp link</li><li>Free GitHub Pages hosting</li><li>Typical delivery: 2–3 days</li></ul><a class="button button-outline" href="https://wa.me/2347046855205?text=Hi%2C%20I%27d%20like%20to%20discuss%20the%20Basic%20website%20plan%20at%20NGN45%2C000" target="_blank" rel="noopener noreferrer">Start small. Look great. ↗</a><small>Custom domain not included.</small></article><article class="pricing-card featured"><span class="eyebrow">THE NEXT CHAPTER <b>POPULAR</b></span><h3>Standard</h3><p>Room for your story to grow.</p><div class="plan-price">₦75,000<span> / project</span></div><p class="plan-usd">International: $90</p><ul><li>4–5 beautifully connected pages</li><li>Responsive design & development</li><li>Contact form & WhatsApp link</li><li>Google Maps integration</li><li>.com domain & hosting for 1 year</li><li>Typical delivery: 5–7 days</li></ul><a class="button button-dark" href="https://wa.me/2347046855205?text=Hi%2C%20I%27d%20like%20to%20discuss%20the%20Standard%20website%20plan%20at%20NGN75%2C000" target="_blank" rel="noopener noreferrer">Let's build your next chapter ↗</a></article><article class="pricing-card"><span class="eyebrow">THE FULL PICTURE</span><h3>Premium</h3><p>A more powerful online presence.</p><div class="plan-price">₦200,000<span> / project</span></div><p class="plan-usd">International: $200</p><ul><li>Full business website</li><li>Online store & product catalog</li><li>Admin dashboard & authentication</li><li>Paystack / Flutterwave integration</li><li>Domain & hosting for 1 year</li><li>SEO setup · Typical delivery: 2 weeks</li></ul><a class="button button-outline" href="https://wa.me/2347046855205?text=Hi%2C%20I%27d%20like%20to%20discuss%20the%20Premium%20website%20plan%20at%20NGN200%2C000" target="_blank" rel="noopener noreferrer">Make room for more ↗</a></article></div><div class="pricing-note"><p>Something outside the box? <a href="#contact">Let's make a plan together ↗</a></p><span>Prices in NGN. Domain & hosting renewal after year one: ₦15,000/year.<br>Delivery starts once the scope and content are ready.</span></div></section>
-    <section class="section-shell faq-section"><div><p class="eyebrow">A FEW GOOD QUESTIONS</p><h2>Good to know.</h2></div><div class="faq-list"><details><summary>Can we work together remotely?</summary><p>Absolutely. We can discuss your project, share ideas, review the design, and launch your site remotely. WhatsApp is the easiest place to start.</p></details><details><summary>What do you need from me?</summary><p>A little about your business, what you want the site to achieve, and any branding, text, or photos you already have. We'll agree on everything else during discovery.</p></details><details><summary>Can you improve my existing website?</summary><p>Yes. Share your current website and what isn't working for you. We'll discuss whether a focused refresh or a more complete redesign is the best fit.</p></details><details><summary>Can I request something custom?</summary><p>Of course. Extra pages, booking systems, custom integrations, or a completely different idea — tell us what you have in mind and we'll work out a scope and quote.</p></details><details><summary>Do you work with international clients?</summary><p>Yes. I work with clients worldwide and accept payment in USD or NGN. Tell me your location and I'll quote in whichever currency is easiest for you.</p></details></div></section>
-    <section id="contact" class="contact-section"><div class="section-shell"><div class="section-top"><p class="eyebrow">06 / YOUR NEXT CHAPTER</p><span><span class="availability-dot"></span> Open for projects</span></div><h2>Something good<br>starts with <em>hello.</em><span aria-hidden="true">↗</span></h2><div class="contact-bottom"><p>A new business, a fresh direction, or an idea you can't stop thinking about. We'd love to hear it.</p><a class="button button-white" href="https://wa.me/2347046855205?text=Hi%20NOVA%20CRAFT%27S%20STUDIO%27S%2C%20let%27s%20talk%20about%20my%20website%20project." target="_blank" rel="noopener noreferrer">Let's talk on WhatsApp ↗</a></div><div class="contact-channels"><a href="https://wa.me/2347046855205" target="_blank" rel="noopener noreferrer"><span>WhatsApp</span>Direct message ↗</a><a href="https://t.me/nova_C_assistantbot" target="_blank" rel="noopener noreferrer"><span>Telegram</span>Business bot ↗</a><a href="https://t.me/novahq2" target="_blank" rel="noopener noreferrer"><span>Telegram</span>Community group ↗</a><a href="https://t.me/NovaCraftHQ" target="_blank" rel="noopener noreferrer"><span>Telegram</span>Channel ↗</a><a href="https://youtube.com/@novacrafttech" target="_blank" rel="noopener noreferrer"><span>YouTube</span>Watch the work ↗</a><a href="https://instagram.com/novacraft.studio3" target="_blank" rel="noopener noreferrer"><span>Instagram</span>Studio diary ↗</a></div><p class="contact-intl">International clients welcome — pay in USD or NGN.</p></div></section>
+
+    <section id="work" class="section-shell section-space section-divider">
+      <div class="section-top"><p class="eyebrow">02 / SELECTED WORK</p><span class="muted">Interactive demos</span></div>
+      <div class="section-heading">
+        <h2>Proof, not promises.</h2>
+        <p>Three live concept builds — real interactions, distinct personalities, and a glimpse of what JDU Tech Labs can make for your business.</p>
+      </div>
+      <div class="work-grid">
+        <a class="work-card" href="demo-bakery.html">
+          <div class="work-visual">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1200&q=85" alt="Golden freshly baked pastries" loading="lazy">
+            <span class="work-badge">Bakery concept</span>
+            <span class="work-open" aria-hidden="true">↗</span>
+          </div>
+          <div class="work-meta"><div><h3>Butter &amp; Crumb</h3><p>Artisan bakery · Warm, buttery, irresistible</p></div><span>2026</span></div>
+        </a>
+        <a class="work-card" href="demo-restaurant.html">
+          <div class="work-visual">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1200&q=85" alt="Flame-grilled food served at a restaurant" loading="lazy">
+            <span class="work-badge">Restaurant concept</span>
+            <span class="work-open" aria-hidden="true">↗</span>
+          </div>
+          <div class="work-meta"><div><h3>The Flame Grill</h3><p>Dining · A taste of something bold</p></div><span>2026</span></div>
+        </a>
+        <a class="work-card work-wide" href="demo-realestate.html">
+          <div class="work-visual">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1600&q=85" alt="Contemporary home with landscaped outdoor space" loading="lazy">
+            <span class="work-badge">Real estate concept</span>
+            <span class="work-open" aria-hidden="true">↗</span>
+          </div>
+          <div class="work-meta"><div><h3>Prestige Properties</h3><p>Real estate · An elevated point of view</p></div><span>2026</span></div>
+        </a>
+      </div>
+      <p class="note">Independent concept projects, created to show what's possible.</p>
+    </section>
+
+    <section id="pricing" class="section-shell section-space section-divider">
+      <div class="section-top"><p class="eyebrow">03 / PRICING</p><span class="muted">Upfront pricing. Clear scope.</span></div>
+      <div class="section-heading">
+        <h2>Pick a starting point.</h2>
+        <p>We agree on the scope before any work begins. Custom builds, bots, and security research are quoted per project.</p>
+      </div>
+      <div class="pricing-grid">
+        <article class="pricing-card">
+          <span class="eyebrow">THE ESSENTIALS</span>
+          <h3>Basic</h3>
+          <p>A focused first impression.</p>
+          <div class="plan-price">₦45,000<span> / project</span></div>
+          <p class="plan-usd">International: $50</p>
+          <ul>
+            <li>One thoughtfully designed page</li>
+            <li>Responsive across screen sizes</li>
+            <li>Contact form &amp; Telegram link</li>
+            <li>Deployed on Vercel</li>
+            <li>Typical delivery: 2–3 days</li>
+          </ul>
+          <a class="button button-ghost" href="https://t.me/JDUtechlabsCEO" target="_blank" rel="noopener noreferrer">Start small. Look great. ↗</a>
+          <small>Custom domain not included.</small>
+        </article>
+        <article class="pricing-card featured">
+          <span class="eyebrow">THE NEXT CHAPTER <b>POPULAR</b></span>
+          <h3>Standard</h3>
+          <p>Room for your story to grow.</p>
+          <div class="plan-price">₦75,000<span> / project</span></div>
+          <p class="plan-usd">International: $90</p>
+          <ul>
+            <li>4–5 beautifully connected pages</li>
+            <li>Responsive design &amp; development</li>
+            <li>Contact form &amp; Telegram link</li>
+            <li>Google Maps integration</li>
+            <li>.com domain &amp; hosting for 1 year</li>
+            <li>Typical delivery: 5–7 days</li>
+          </ul>
+          <a class="button button-primary" href="https://t.me/JDUtechlabsCEO" target="_blank" rel="noopener noreferrer">Let's build your next chapter ↗</a>
+        </article>
+        <article class="pricing-card">
+          <span class="eyebrow">THE FULL PICTURE</span>
+          <h3>Premium</h3>
+          <p>A more powerful online presence.</p>
+          <div class="plan-price">₦200,000<span> / project</span></div>
+          <p class="plan-usd">International: $200</p>
+          <ul>
+            <li>Full business website</li>
+            <li>Online store &amp; product catalog</li>
+            <li>Admin dashboard &amp; authentication</li>
+            <li>Paystack / Flutterwave integration</li>
+            <li>Domain &amp; hosting for 1 year</li>
+            <li>SEO setup · Typical delivery: 2 weeks</li>
+          </ul>
+          <a class="button button-ghost" href="https://t.me/JDUtechlabsCEO" target="_blank" rel="noopener noreferrer">Make room for more ↗</a>
+          <small>Bot builds &amp; security work quoted separately.</small>
+        </article>
+      </div>
+      <div class="pricing-note">
+        <p>Something outside the box? <a href="#contact">Let's make a plan together ↗</a></p>
+        <span>Prices in NGN. Domain &amp; hosting renewal after year one: ₦15,000/year.<br>Delivery starts once the scope and content are ready.</span>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="section-shell">
+        <div class="section-top"><p class="eyebrow">04 / CONTACT</p><span><span class="dot"></span> Open for projects</span></div>
+        <h2>Something good<br>starts with <em>hello.</em><span aria-hidden="true">↗</span></h2>
+        <p class="contact-lede">A new business, a fresh direction, a bot idea, or a security question. Reach JDU Tech Labs on Telegram — DM, bot, or channel.</p>
+        <div class="contact-channels">
+          <a href="https://t.me/JDUtechlabsCEO" target="_blank" rel="noopener noreferrer"><span>Direct message</span><strong>@JDUtechlabsCEO</strong><em>Talk to the founder ↗</em></a>
+          <a href="https://t.me/JDUtechlabs_bot" target="_blank" rel="noopener noreferrer"><span>Bot</span><strong>@JDUtechlabs_bot</strong><em>Automated enquiries ↗</em></a>
+          <a href="https://t.me/JDUtechlabs_HQ" target="_blank" rel="noopener noreferrer"><span>Channel</span><strong>@JDUtechlabs_HQ</strong><em>News &amp; updates ↗</em></a>
+        </div>
+        <p class="contact-intl">International clients welcome — pay in USD or NGN.</p>
+      </div>
+    </section>
   </main>
-  <footer class="site-footer section-shell"><a class="wordmark" href="index.html" aria-label="NOVA CRAFT'S STUDIO'S home"><span>NOVA CRAFT'S</span><small>STUDIO'S <span class="brand-star" aria-hidden="true">✳</span></small></a><p>Independent by choice. Thoughtful by design.</p><nav class="footer-socials" aria-label="Social links"><a href="https://t.me/NovaCraftHQ" target="_blank" rel="noopener noreferrer">Telegram ↗</a><a href="https://youtube.com/@novacrafttech" target="_blank" rel="noopener noreferrer">YouTube ↗</a><a href="https://instagram.com/novacraft.studio3" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://github.com/K-Void-mdx" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav><span>© 2026 NOVA CRAFT'S STUDIO'S</span><a href="#main" class="back-top">Back to top ↑</a></footer>
+
+  <footer class="site-footer section-shell">
+    <a class="brand" href="index.html" aria-label="JDU Tech Labs home">
+      <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <rect x="12" y="17" width="40" height="32" rx="10" fill="#12161d" stroke="currentColor" stroke-width="3"/>
+        <path d="M32 9v8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="32" cy="7.5" r="2.5" fill="#6d4aff"/>
+        <rect x="6" y="27" width="5" height="12" rx="2.5" fill="#6d4aff"/>
+        <rect x="53" y="27" width="5" height="12" rx="2.5" fill="#6d4aff"/>
+        <circle cx="24" cy="31" r="4" fill="#6d4aff"/>
+        <circle cx="40" cy="31" r="4" fill="#6d4aff"/>
+        <path d="M24 41h16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-text"><strong>JDU</strong><small>Tech Labs</small></span>
+    </a>
+    <p>Built with intent. Tested to be sure.</p>
+    <nav class="footer-socials" aria-label="Contact links">
+      <a href="https://t.me/JDUtechlabsCEO" target="_blank" rel="noopener noreferrer">@JDUtechlabsCEO ↗</a>
+      <a href="https://t.me/JDUtechlabs_bot" target="_blank" rel="noopener noreferrer">@JDUtechlabs_bot ↗</a>
+      <a href="https://t.me/JDUtechlabs_HQ" target="_blank" rel="noopener noreferrer">@JDUtechlabs_HQ ↗</a>
+      <a href="https://github.com/K-Void-mdx" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
+    <span>© 2026 JDU Tech Labs</span>
+    <a href="#main" class="back-top">Back to top ↑</a>
+  </footer>
 </body>
 </html>

@@ -1,7 +1,7 @@
 'use strict';
 (() => {
   const root = document.documentElement;
-  const key = 'novacraft-theme';
+  const key = 'jdu-theme';
   const media = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
   const buttons = () => [...document.querySelectorAll('[data-theme-toggle]')];
 

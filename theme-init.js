@@ -2,7 +2,7 @@
 (function () {
   var saved = null;
   try {
-    saved = localStorage.getItem('novacraft-theme');
+    saved = localStorage.getItem('jdu-theme');
   } catch (error) {
     saved = null;
   }
