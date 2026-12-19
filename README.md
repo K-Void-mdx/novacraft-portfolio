@@ -1,8 +1,10 @@
 # JDU Tech Labs
 
-Portfolio and interactive demo sites for **JDU Tech Labs** — AI jailbreak research, Telegram & WhatsApp bots, web builds, and cybersecurity & reverse engineering. Built with HTML, CSS, and vanilla JavaScript. No build step or backend is required.
+**A multidisciplinary technology company.** JDU Tech Labs works across web engineering and digital products, AI research and automation, cybersecurity, reverse engineering, and custom software research.
 
-Live URL: **https://jdutechlabs.vercel.app/**
+Built with HTML, CSS and vanilla JavaScript. No build step or backend is required.
+
+Live URL: https://jdutechlabs.vercel.app/
 
 ## Preview locally
 
@@ -12,13 +14,23 @@ From this directory, run:
 python3 -m http.server 8080
 ```
 
-Open `http://localhost:8080`.
+Open http://localhost:8080.
 
-## Pages
+## Main site pages
+
+| Page | Purpose |
+| --- | --- |
+| `index.html` | Company homepage, capabilities, selected demos, web package starting prices and contact CTA |
+| `services.html` | Overview of all four capability areas |
+| `web-studio.html` | Website services, packages and all seven concept demos |
+| `ai-automation.html` | AI research, conversational bots and workflow automation |
+| `security-research.html` | Authorized application security, reverse engineering and vulnerability research |
+| `about-contact.html` | Company philosophy and contact channels |
+
+## Interactive concept demos
 
 | Page | Experience |
 | --- | --- |
-| `index.html` | JDU Tech Labs portfolio — hero, services, selected work, pricing, and contact |
 | `demo-bakery.html` | Butter & Crumb artisan bakery |
 | `demo-restaurant.html` | The Flame Grill restaurant |
 | `demo-realestate.html` | Prestige Properties real estate |
@@ -27,49 +39,34 @@ Open `http://localhost:8080`.
 | `demo-barber.html` | Blade & Style barbershop |
 | `demo-fitness.html` | IronHouse fitness studio |
 
-The main portfolio features the Butter & Crumb, The Flame Grill, and Prestige Properties demos. The remaining demo pages are kept as extra concepts.
+Demo brands, products, prices, property listings and booking details are illustrative concepts, not live businesses or inventory.
 
 ## Editing
 
-- `styles.css`: JDU Tech Labs dark charcoal theme (background `#0b0d10`, silver/white text, purple accent `#6d4aff`), layout, and responsive rules.
-- `site.js`: mobile navigation.
-- `demo.css`: demo layouts and individual brand palettes.
-- `demo-data.js`: demo content, images, products, services, prices, and business information.
-- `demo.js`: shared demo rendering, product filtering, bags, quick view, property search, shortlists, forms, and mobile navigation.
-- `theme-init.js`: applies the saved or system theme before styles load on demo pages.
-- `theme-toggle.js`: shared demo light/dark toggle.
-- `theme.css`: demo theme palettes.
-- `favicon.svg`: JDU robot logo favicon.
+- `styles.css`: core design tokens, layout primitives, shared site styling and responsive rules.
+- `pages.css`: redesign components and page-specific responsive layouts.
+- `site.js`: accessible mobile navigation and optional category filters.
+- `demo.css`: shared demo layout and individual concept art direction.
+- `demo-data.js`: demo content, images, products, services, prices and business information.
+- `demo.js`: shared demo rendering, product filtering, bags, quick view, property search, shortlists and inquiry flows.
+- `theme-init.js`, `theme-toggle.js`, `theme.css`: saved/system theme selection and demo theme palettes.
+- `favicon.svg`: JDU robot logo.
 
-Demo HTML files choose their experience with `data-demo` on the body. Their content is rendered by JavaScript. The main portfolio is fully authored in HTML.
+## Preserved demo interactions
 
-## Contact channels
+- Store bags support quantities, item removal, size selection and calculated subtotals. Bags are saved separately per demo in browser storage under the `jdu-` prefix.
+- Checkout and inquiry forms assemble a message, copy it to the clipboard and open a Telegram DM with `@JDUtechlabsCEO`. They do not collect payment or create a server-side order.
+- Booking and inquiry forms validate required fields and include entered details in the prepared message.
+- Property search filters the illustrative catalog by keyword, type and price. Favorite properties are saved locally on the device.
+- The demos do not require authentication, a database or geolocation.
+- All demo inquiries go to JDU Tech Labs on Telegram.
 
-- Direct message: `@JDUtechlabsCEO` — https://t.me/JDUtechlabsCEO
-- Bot: `@JDUtechlabs_bot` — https://t.me/JDUtechlabs_bot
-- Channel: `@JDUtechlabs_HQ` — https://t.me/JDUtechlabs_HQ
+## Contact
 
-## Interactions
-
-- Store bags support quantities, item removal, size selection, and a calculated subtotal. Bags are saved separately per demo in browser storage under the `jdu-` prefix.
-- Checkout and inquiry forms assemble a message, copy it to the clipboard, and open a Telegram DM with `@JDUtechlabsCEO`. They do not collect payment or create a server-side order.
-- Booking and inquiry forms validate required fields and include the entered details in the prepared message.
-- Property search filters the illustrative catalog by keyword, type, and price. Favorite properties are saved locally on the device.
-- All demo inquiries go to JDU Tech Labs on Telegram. Demo brands and property listings are concepts, not live businesses or inventory.
-- There is no authentication, comment section, Supabase integration, or geolocation dependency.
-
-Fonts are delivered by Google Fonts and photographs by Unsplash. Native font fallbacks are provided. Reduced-motion preferences are respected.
+- Direct message: @JDUtechlabsCEO — https://t.me/JDUtechlabsCEO
+- Bot: @JDUtechlabs_bot — https://t.me/JDUtechlabs_bot
+- Channel: @JDUtechlabs_HQ — https://t.me/JDUtechlabs_HQ
 
 ## Deployment
 
-Deploy the repository root as a static site on Vercel. No install command, build command, environment variables, or database configuration is necessary. Publish all HTML, CSS, JavaScript, SVG, and demo files together.
-
-### Deploy from a phone
-
-1. Open **https://github.com/K-Void-mdx/jdutechlabs** in your phone browser and confirm the `main` branch has the latest files.
-2. Go to **https://vercel.com/new** in your phone browser and sign in with GitHub if prompted.
-3. Under **Import Git Repository**, find **K-Void-mdx/jdutechlabs** and tap **Import**. (If it is not listed, tap **Adjust GitHub App Permissions** and grant Vercel access to the repo.)
-4. On the Configure Project screen, set **Project Name** to `jdutechlabs`. Leave Framework Preset as **Other**, Root Directory as `./`, and Build and Output Settings empty.
-5. Tap **Deploy** and wait for the build to finish.
-6. Open **https://jdutechlabs.vercel.app/** to verify the live site.
-7. Optional: in **Project Settings → Domains**, confirm `jdutechlabs.vercel.app` is listed. Every push to `main` redeploys automatically.
+Deploy the repository root as a static site on Vercel. No install command, build command, environment variables or database configuration is required. Publish all HTML, CSS, JavaScript and SVG files together.
